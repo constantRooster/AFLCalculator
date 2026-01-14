@@ -6,7 +6,7 @@
 
 using namespace std;
 
-/*Function to perform the main complex calculation required*/
+/*Function to perform the main complex calculation requireds*/
 double Calculate(int p[4], int x) {
 
     return ((-(p[1]+p[2])+sqrt((pow(p[1]+p[2],2)+4*(pow(x,2)+x*(p[0]+p[3])+(p[0]*p[3])-(p[1]*p[2])))))/2);
