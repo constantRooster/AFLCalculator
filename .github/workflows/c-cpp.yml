@@ -1,0 +1,20 @@
+name: C/C++ CI
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Compile the code
+      run: g++ AFLPercentageCalculator.cpp main.cpp -o my_executable  # Replace main.cpp with your actual file name
+
+    - name: Run the program
+      run: ./my_executable
